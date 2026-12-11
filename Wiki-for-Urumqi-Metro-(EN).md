@@ -2,6 +2,9 @@
 
 > [中文版](https://github.com/SuoHouDaiShi/UrumqiMetro_IssueTracker/wiki/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%9C%B0%E9%93%81%E7%BB%B4%E5%9F%BA)
 
+> [!CAUTION]
+> The English version was translated by AI, may not be 100% accurate from the Chinese version.
+
 Applies to version **1.0.0-release**. Passengers can start from "Ticketing & Top-up", while station builders can start from preparing the MTR station area and placing equipment. The technical index lists item IDs, sign identifiers, and save data that can be used for map maintenance. Monetary amounts in this document default to in-game calculation units.
 
 - [Version & Basic Operations](#version--basic-operations)
